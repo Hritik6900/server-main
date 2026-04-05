@@ -1,0 +1,11 @@
+numpy
+opencv-python
+ultralytics
+pyzmq
+requests
+onnxruntime-gpu
+torch
+torchvision
+fastapi
+uvicorn[standard]
+pydantic
